@@ -1,5 +1,5 @@
 /* Puzzlora service worker — offline support */
-const CACHE = 'puzzlora-v4';
+const CACHE = 'puzzlora-v5';
 const CORE = ['.', 'index.html', 'new-puzzles.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
